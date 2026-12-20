@@ -1,8 +1,8 @@
 # Mom Just Learned to Text: The One-Liner
 
 [![make.fun bounty](https://make.fun/badge/u-namduong-dev1809-mom-just-learned-to-text-the-one-f98f76f8.svg)](https://make.fun/bounty/u-namduong-dev1809-mom-just-learned-to-text-the-one-f98f76f8)
-[![rank](https://make.fun/badge/kshsbbsn/oneliner10-momtext/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-mom-just-learned-to-text-the-one-f98f76f8/leaderboard)
-[![reward](https://make.fun/badge/kshsbbsn/oneliner10-momtext/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-mom-just-learned-to-text-the-one-f98f76f8)
+[![rank](https://make.fun/badge/u-namduong-dev1809-mom-just-learned-to-text-the-one-f98f76f8/kshsbbsn/oneliner10-momtext/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-mom-just-learned-to-text-the-one-f98f76f8/leaderboard)
+[![reward](https://make.fun/badge/u-namduong-dev1809-mom-just-learned-to-text-the-one-f98f76f8/kshsbbsn/oneliner10-momtext/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-mom-just-learned-to-text-the-one-f98f76f8)
 
 Entry for the make.fun bounty "Mom Just Learned to Text: The One-Liner":
 the funniest one-line text a mom sends right after learning to text,
